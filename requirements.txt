@@ -1,0 +1,5 @@
+streamlit>=1.69
+pandas>=2.2
+yfinance>=1.0
+plotly>=6.0
+requests>=2.31

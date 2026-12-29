@@ -1,0 +1,709 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "ground",
+ "canvas": [
+  36,
+  20
+ ],
+ "anchor_px": [
+  18,
+  18
+ ],
+ "palette": {
+  "~": "#000000",
+  "a": "#FFFFFF",
+  "b": "#FFD65C",
+  "c": "#4C9A42",
+  "d": "#66AE48",
+  "e": "#F0665A",
+  "f": "#C93F3F",
+  "g": "#C9A2F2",
+  "h": "#8E66C9",
+  "i": "#8F5A2E",
+  "j": "#5F9A3A",
+  "k": "#A3D463",
+  "l": "#C2BDB4",
+  "m": "#9B9690",
+  "n": "#706B68",
+  "o": "#D8402F",
+  "p": "#F6E8CF",
+  "q": "#CDB992",
+  "r": "#C9C2B4",
+  "s": "#968F82",
+  "t": "#AFA899",
+  "u": "#857E73",
+  "v": "#B58663",
+  "w": "#A17452",
+  "x": "#6B4530",
+  "y": "#8D6143",
+  "z": "#C99B77",
+  "A": "#70472E",
+  "B": "#5A3823",
+  "C": "#8bc34f",
+  "D": "#c0e67f",
+  "E": "#74ae42",
+  "F": "#a3d463",
+  "G": "#80543a",
+  "H": "#94664a",
+  "I": "#a97c5c",
+  "J": "#6d452c",
+  "K": "#5a3823"
+ },
+ "poses": {
+  "daisy": [
+   "..a..",
+   ".aba.",
+   "..a..",
+   "..c..",
+   ".dc..",
+   "..cd."
+  ],
+  "tulip": [
+   "e.e",
+   "efe",
+   "efe",
+   ".c.",
+   "dc.",
+   ".cd"
+  ],
+  "bell": [
+   "..g.",
+   ".gh.",
+   "ghc.",
+   ".gcg",
+   "..c.",
+   ".dc."
+  ],
+  "sun": [
+   ".bbb.",
+   "biiib",
+   "biiib",
+   ".bbb.",
+   "..c..",
+   ".dc..",
+   "..cd."
+  ],
+  "tuft": [
+   ".j..k..",
+   "jk.jj.j",
+   ".jkjkj.",
+   "..jjj.."
+  ],
+  "stones": [
+   "...lm...",
+   "..lmmn..",
+   "llmmnn.l",
+   "lmmnnnlm"
+  ],
+  "mushroom": [
+   ".ooo.",
+   "oaooa",
+   "oooao",
+   ".pp..",
+   ".pq.."
+  ],
+  "step0": [
+   "...rrrrrr...",
+   ".rsssrrrrrr.",
+   "ttttttsttttt",
+   "tttttttttttt",
+   ".uuuuuuuuuu.",
+   "..uuuuuuu..."
+  ],
+  "step1": [
+   "..rrrrrrr...",
+   ".rrrssrrrrr.",
+   "ttsttttttttt",
+   "ttttttttsttt",
+   ".uuuuuuuuuu.",
+   "..uuuuuuu..."
+  ],
+  "step2": [
+   "...rrrrrrr..",
+   ".rrrrrrrrrr.",
+   "tttststtsttt",
+   "tttttttstttt",
+   ".uuuuuuuuuu.",
+   "...uuuuuu..."
+  ],
+  "mound": [
+   "..........vvvvvvvvvvvv..........",
+   "....wwwwwxwvvvvvwwwwwwwxwwyz....",
+   ".yyyyyyywwwxzwwwzwwyyyyyxyyyyAA.",
+   "AAAAxyyyyyyyyyyyyyyyyyAAAAAAAAAA",
+   "BBAAAAAAAAAAyyyAzAAAAAAxABxBBBBB",
+   "..BBBBBBBAAAAAAAAABBBBBBBBBBBB..",
+   ".....BBBBBBBBBBBBBBBBBBBBBB....."
+  ],
+  "grass0": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCDCCCCCCCCC",
+   "CCECECFCCCCCCCCC",
+   "CCCECCECCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCECECCCC",
+   "CCCCCCCCCCECCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCEECCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass1": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCECECCCCC",
+   "CCCCCCCCCECCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCFFCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCFFCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCFCCCCCCCCC",
+   "CCCCCCECCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass2": [
+   "CCCCCCCCCCCCCCCC",
+   "CCECECCCCCCCCCCC",
+   "CCCECCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CFCCCCCCCCCCFCCC",
+   "CECCCCCCCCCCECCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCDC",
+   "CCCCCCCCCCCCCCFC",
+   "CCCCCCCCCCCCCCEC",
+   "CCFFCCCCCFCCCCCC",
+   "CCCCCCCCCECCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass3": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCECECCCCCCCCCC",
+   "CCCCECCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCFCCCCCCCCC",
+   "CCCCCCECCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCFCC",
+   "CCCCCCCCCCCCCECC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCECECCCCCCC",
+   "CCCCCCCECCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass4": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCDCCC",
+   "CCCCFCCCCCCCFCFC",
+   "CCCCECCCCCCCECEC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCFCFCCCCCCCC",
+   "CCCCCEFECCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCEECCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass5": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCECECCCCCCCCC",
+   "CCCCCECCCFCCCCCC",
+   "CCCCCCCCCECCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCDCCCCCCCCCCCCC",
+   "CCFCCCCCCCCCCCFC",
+   "CCECCCCCCCCCCCEC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCFCCC",
+   "CCCCCCCCCCCCECCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCFCFCECECC",
+   "CCCCCCCEFECCECCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass6": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCECECC",
+   "CCCCCCCCCCCCECCC",
+   "CCCCECECCCCCCCCC",
+   "CCCCCECCCCCCCCCC",
+   "CCCCCCCCCCCCFFCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCFCCCCCCCCCCCC",
+   "CCCECCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "grass7": [
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCFCFCCCCC",
+   "CCCCCCCCEFECCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCFC",
+   "CCCCCCCCCFCCCCEC",
+   "CCCCCCCCCECCCCCC",
+   "CCCECECCCCCCCCCC",
+   "CCCCECCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC",
+   "CCCCCCCCCCCCCCCC"
+  ],
+  "soil0": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGHHGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGIHGGGGGGGG",
+   "GGGGGGJKGGGGGHHG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GJGGGGGGJGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGHHHGGGGG",
+   "GGGGGGGGJJJGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil1": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GJJJJGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGHHGGGG",
+   "GGGGIHGGGGGGGGGG",
+   "GGGGJKGGHHGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGJJJJGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil2": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGIHGGGGG",
+   "GGGGGGGGGJKGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGJJJJGGGGHHGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGKGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGHHHGGGGGGGG",
+   "GGGGGJJJGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil3": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGJGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGHHGGGGGG",
+   "GGGGGGGGGGGHHHGG",
+   "GGGGGGGGGGGJJJGG",
+   "GGGGGHHHGGGGGGGG",
+   "GGGGGJJJGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGHHGGGJG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil4": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGJGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGHHGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGKGGGGGGGGGGGG",
+   "GGGGGGGGGGGIHGGG",
+   "GGGGGGGGGGGJKGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil5": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGHHGGGGGGGGGGGG",
+   "GGGGGGGHHGGGGGGG",
+   "GGGGGGGGGGGGGHHG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGHHGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGIHGGG",
+   "GGGGGGGGGGGJKGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGJGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil6": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGHHHGGG",
+   "GGGGGGGGGGJJJGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGHHGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGJGGG",
+   "GGGGGGGJJJJGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGKGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG"
+  ],
+  "soil7": [
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGHHHG",
+   "GGGGGGGGGGGGJJJG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGGGGGGGGGGGGG",
+   "GGGGJGGGGGGGGGGG",
+   "GGGGGGGGGJGGGGGG",
+   "GGGGHHHGGGGGGGGG",
+   "GGGGJJJGGGGGGGGG",
+   "GGGGGGGGGGGGGIHG",
+   "GGGGGGGGGGGGGJKG",
+   "GGGGGGGGGGGGGGGG"
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "daisy"
+  }
+ ],
+ "frames": [
+  {
+   "name": "daisy",
+   "layers": {
+    "art": {
+     "rows": "daisy",
+     "dx": 16,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "tulip",
+   "layers": {
+    "art": {
+     "rows": "tulip",
+     "dx": 17,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "bell",
+   "layers": {
+    "art": {
+     "rows": "bell",
+     "dx": 16,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "sun",
+   "layers": {
+    "art": {
+     "rows": "sun",
+     "dx": 16,
+     "dy": 11
+    }
+   }
+  },
+  {
+   "name": "tuft",
+   "layers": {
+    "art": {
+     "rows": "tuft",
+     "dx": 15,
+     "dy": 14
+    }
+   }
+  },
+  {
+   "name": "stones",
+   "layers": {
+    "art": {
+     "rows": "stones",
+     "dx": 14,
+     "dy": 14
+    }
+   }
+  },
+  {
+   "name": "mushroom",
+   "layers": {
+    "art": {
+     "rows": "mushroom",
+     "dx": 16,
+     "dy": 13
+    }
+   }
+  },
+  {
+   "name": "step0",
+   "layers": {
+    "art": {
+     "rows": "step0",
+     "dx": 12,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "step1",
+   "layers": {
+    "art": {
+     "rows": "step1",
+     "dx": 12,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "step2",
+   "layers": {
+    "art": {
+     "rows": "step2",
+     "dx": 12,
+     "dy": 12
+    }
+   }
+  },
+  {
+   "name": "mound",
+   "layers": {
+    "art": {
+     "rows": "mound",
+     "dx": 2,
+     "dy": 11
+    }
+   }
+  },
+  {
+   "name": "grass0",
+   "layers": {
+    "art": {
+     "rows": "grass0",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass1",
+   "layers": {
+    "art": {
+     "rows": "grass1",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass2",
+   "layers": {
+    "art": {
+     "rows": "grass2",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass3",
+   "layers": {
+    "art": {
+     "rows": "grass3",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass4",
+   "layers": {
+    "art": {
+     "rows": "grass4",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass5",
+   "layers": {
+    "art": {
+     "rows": "grass5",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass6",
+   "layers": {
+    "art": {
+     "rows": "grass6",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "grass7",
+   "layers": {
+    "art": {
+     "rows": "grass7",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil0",
+   "layers": {
+    "art": {
+     "rows": "soil0",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil1",
+   "layers": {
+    "art": {
+     "rows": "soil1",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil2",
+   "layers": {
+    "art": {
+     "rows": "soil2",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil3",
+   "layers": {
+    "art": {
+     "rows": "soil3",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil4",
+   "layers": {
+    "art": {
+     "rows": "soil4",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil5",
+   "layers": {
+    "art": {
+     "rows": "soil5",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil6",
+   "layers": {
+    "art": {
+     "rows": "soil6",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  },
+  {
+   "name": "soil7",
+   "layers": {
+    "art": {
+     "rows": "soil7",
+     "dx": 10,
+     "dy": 2
+    }
+   }
+  }
+ ]
+}

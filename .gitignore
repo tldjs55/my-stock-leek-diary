@@ -1,0 +1,7 @@
+.venv/
+my_portfolio.db*
+.streamlit/secrets.toml
+.DS_Store
+__pycache__
+.git/
+.pytest_cache/

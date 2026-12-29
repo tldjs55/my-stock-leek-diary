@@ -1,0 +1,407 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "chop",
+ "canvas": [
+  56,
+  40
+ ],
+ "anchor_px": [
+  16,
+  37
+ ],
+ "palette": {
+  "k": "#3A2417",
+  "y": "#FCE79A",
+  "h": "#F2C95C",
+  "H": "#C9963A",
+  "R": "#CF4B3E",
+  "Q": "#96322A",
+  "g": "#7ED063",
+  "G": "#3F8F3E",
+  "s": "#FAD6AC",
+  "S": "#DDA277",
+  "p": "#F0927E",
+  "e": "#33201A",
+  "o": "#8A5630",
+  "O": "#5E3820",
+  "r": "#E8705F",
+  "q": "#B5483C",
+  "b": "#5488C7",
+  "B": "#38639C",
+  "w": "#FFE38A",
+  "P": "#294B7A",
+  "t": "#8A5630",
+  "T": "#5E3820",
+  "W": "#FFFFFF",
+  "m": "#D3DFE5",
+  "M": "#8C9EA8",
+  "n": "#C98B51",
+  "N": "#8F5A2E",
+  "f": "#56656C"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "head_side": [
+   "ooooossssss.",
+   "ooooossssss.",
+   "oooossssess.",
+   "oooossssesss",
+   ".ooossspps..",
+   "..ssssssss..",
+   "...SSSSss..."
+  ],
+  "body_side": [
+   "...rrrrrq...",
+   "...rbbrrq...",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "legs_side": [
+   "...bbbbB....",
+   "...bbbbB....",
+   "...bbbbB....",
+   "...ttttT....",
+   "...tttttT..."
+  ],
+  "legs_fore": [
+   "...bbbbbb...",
+   "..PPP.bbbb..",
+   ".PPP...bbb..",
+   ".TTT...ttt..",
+   "TTT....tttt."
+  ],
+  "hat": [
+   ".....yyyyyhhh.....",
+   "....yyyhhhhhHH....",
+   "....yyhhhhhhHH....",
+   "....RRRRRRRRQQ....",
+   ".yyyyyhhhhhhhhHHH.",
+   "yyyhhhhhhhhhhhhHHH",
+   "..HHHHHHHHHHHHHH.."
+  ],
+  "arm": [
+   "rrq",
+   "rrq",
+   "rrq",
+   "ssS"
+  ],
+  "arm_out": [
+   "rrrrrss",
+   "qqqqqSS"
+  ],
+  "arm_up": [
+   ".......ss",
+   "......rss",
+   ".....rrq.",
+   "....rrq..",
+   "..rrrq...",
+   ".rrrq....",
+   ".rrq....."
+  ],
+  "arm_low": [
+   "rrr...",
+   "qrrr..",
+   ".qqrss",
+   "...qSS"
+  ],
+  "up": [
+   "....mWWWm...",
+   "..mWWmmmmm..",
+   ".mWm....mmm.",
+   ".Wm.......mm",
+   "mmm........m",
+   "mm..........",
+   ".mf.........",
+   "..ff........",
+   "..nn........",
+   "..nN........",
+   "..nN........"
+  ],
+  "out": [
+   "........mWWWWm....",
+   "......mWWmmmmmm...",
+   ".....mm.......mm..",
+   "nnnnff.........m..",
+   "NNNNff........mm..",
+   "............mmmm..",
+   "..........mmm....."
+  ],
+  "low": [
+   ".....mWWm..",
+   "....mWWWWm.",
+   "...mmm...mm",
+   "..fmm.....m",
+   ".nnf......m",
+   "nn........."
+  ]
+ },
+ "layers": [
+  {
+   "name": "legs",
+   "z": 0,
+   "origin": [
+    10,
+    31
+   ],
+   "rows": "legs_side"
+  },
+  {
+   "name": "body",
+   "z": 1,
+   "origin": [
+    10,
+    25
+   ],
+   "rows": "body_side"
+  },
+  {
+   "name": "head",
+   "z": 2,
+   "origin": [
+    10,
+    18
+   ],
+   "rows": "head_side"
+  },
+  {
+   "name": "hat",
+   "z": 4,
+   "origin": [
+    7,
+    11
+   ],
+   "rows": "hat"
+  },
+  {
+   "name": "leaf",
+   "z": 5,
+   "origin": [
+    13,
+    9
+   ],
+   "rows": [
+    "g...g.",
+    ".gGg.."
+   ]
+  },
+  {
+   "name": "sickle",
+   "z": 6,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "up"
+  },
+  {
+   "name": "arm",
+   "z": 7,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "arm_up"
+  }
+ ],
+ "frames": [
+  {
+   "name": "chop-1",
+   "layers": {
+    "head": {
+     "dx": 0,
+     "dy": 0
+    },
+    "body": {
+     "dx": 0,
+     "dy": 0
+    },
+    "hat": {
+     "dx": 0,
+     "dy": 0
+    },
+    "leaf": {
+     "dx": 0,
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side",
+     "dx": 0
+    },
+    "arm": {
+     "rows": "arm_up",
+     "dx": 17,
+     "dy": 20
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 22,
+     "dy": 11
+    }
+   }
+  },
+  {
+   "name": "chop-2",
+   "layers": {
+    "head": {
+     "dx": -2,
+     "dy": 1
+    },
+    "body": {
+     "dx": -2,
+     "dy": 1
+    },
+    "hat": {
+     "dx": -2,
+     "dy": 1
+    },
+    "leaf": {
+     "dx": -2,
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_side",
+     "dx": 0
+    },
+    "arm": {
+     "rows": "arm_up",
+     "dx": 14,
+     "dy": 20
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 18,
+     "dy": 10
+    }
+   }
+  },
+  {
+   "name": "chop-3",
+   "layers": {
+    "head": {
+     "dx": 3,
+     "dy": 2
+    },
+    "body": {
+     "dx": 3,
+     "dy": 2
+    },
+    "hat": {
+     "dx": 3,
+     "dy": 2
+    },
+    "leaf": {
+     "dx": 3,
+     "dy": 2
+    },
+    "legs": {
+     "rows": "legs_fore",
+     "dx": 1
+    },
+    "arm": {
+     "rows": "arm_out",
+     "dx": 18,
+     "dy": 29
+    },
+    "sickle": {
+     "rows": "out",
+     "dx": 25,
+     "dy": 26
+    }
+   }
+  },
+  {
+   "name": "chop-4",
+   "layers": {
+    "head": {
+     "dx": 1,
+     "dy": 2
+    },
+    "body": {
+     "dx": 1,
+     "dy": 2
+    },
+    "hat": {
+     "dx": 1,
+     "dy": 2
+    },
+    "leaf": {
+     "dx": 1,
+     "dy": 2
+    },
+    "legs": {
+     "rows": "legs_fore",
+     "dx": 1
+    },
+    "arm": {
+     "rows": "arm_low",
+     "dx": 16,
+     "dy": 28
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 22,
+     "dy": 26
+    }
+   }
+  },
+  {
+   "name": "chop-5",
+   "layers": {
+    "head": {
+     "dx": 0,
+     "dy": 1
+    },
+    "body": {
+     "dx": 0,
+     "dy": 1
+    },
+    "hat": {
+     "dx": 0,
+     "dy": 1
+    },
+    "leaf": {
+     "dx": 0,
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_side",
+     "dx": 0
+    },
+    "arm": {
+     "rows": "arm_low",
+     "dx": 15,
+     "dy": 27
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 21,
+     "dy": 25
+    }
+   }
+  }
+ ],
+ "clips": {
+  "chop": {
+   "frames": [
+    "chop-1",
+    "chop-2",
+    "chop-3",
+    "chop-4",
+    "chop-5"
+   ],
+   "duration_ms": [
+    110,
+    140,
+    120,
+    150,
+    180
+   ],
+   "loop": false
+  }
+ }
+}

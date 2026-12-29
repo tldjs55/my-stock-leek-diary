@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#2F7D3B"
+backgroundColor = "#CDE5A3"
+secondaryBackgroundColor = "#FFF9E6"
+textColor = "#2A170C"
+borderColor = "#3A2417"
+baseRadius = "none"
+baseFontSize = 18
+font = "'Cubic 11', 'PingFang TC', 'Microsoft JhengHei', monospace"
+
+# 沒有登入機制，只允許本機連線；要對外開放前請先加上驗證
+[server]
+address = "localhost"
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

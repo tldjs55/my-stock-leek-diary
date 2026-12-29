@@ -1,0 +1,216 @@
+{
+ "schema": "codeart2d.fx.v1",
+ "canvas": [
+  64,
+  64
+ ],
+ "origin": [
+  32,
+  32
+ ],
+ "palette": {
+  "white": "#ffffff",
+  "ice": "#d3eef5",
+  "blue": "#8fc6d8",
+  "gold": "#ffd65c",
+  "ember": "#ef7d57"
+ },
+ "effects": [
+  {
+   "id": "straight-1",
+   "durationMs": 250,
+   "impactMs": 100,
+   "seed": 7,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "blade",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 19,
+     "from": -95,
+     "to": 65,
+     "width": 6,
+     "trail": 0.8
+    }
+   ],
+   "ramps": {
+    "blade": [
+     "white",
+     "ice",
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "straight-2",
+   "durationMs": 250,
+   "impactMs": 100,
+   "seed": 9,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "blade",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 20,
+     "from": 75,
+     "to": -85,
+     "width": 6,
+     "trail": 0.8
+    }
+   ],
+   "ramps": {
+    "blade": [
+     "white",
+     "ice",
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "straight-3",
+   "durationMs": 350,
+   "impactMs": 150,
+   "seed": 11,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "fire",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 23,
+     "from": -170,
+     "to": 80,
+     "width": 9,
+     "trail": 0.9
+    },
+    {
+     "type": "sparks",
+     "ramp": "fire",
+     "origin": [
+      52,
+      34
+     ],
+     "count": 8,
+     "angle": 0,
+     "spread": 150,
+     "speed": 45,
+     "lifeMs": 200,
+     "length": 3
+    }
+   ],
+   "ramps": {
+    "fire": [
+     "white",
+     "gold",
+     "ember"
+    ]
+   }
+  },
+  {
+   "id": "diagonal-1",
+   "durationMs": 250,
+   "impactMs": 100,
+   "seed": 7,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "blade",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 19,
+     "from": -50,
+     "to": 110,
+     "width": 6,
+     "trail": 0.8
+    }
+   ],
+   "ramps": {
+    "blade": [
+     "white",
+     "ice",
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "diagonal-2",
+   "durationMs": 250,
+   "impactMs": 100,
+   "seed": 9,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "blade",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 20,
+     "from": 120,
+     "to": -40,
+     "width": 6,
+     "trail": 0.8
+    }
+   ],
+   "ramps": {
+    "blade": [
+     "white",
+     "ice",
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "diagonal-3",
+   "durationMs": 350,
+   "impactMs": 150,
+   "seed": 11,
+   "primitives": [
+    {
+     "type": "slash",
+     "ramp": "fire",
+     "center": [
+      32,
+      32
+     ],
+     "radius": 23,
+     "from": -125,
+     "to": 125,
+     "width": 9,
+     "trail": 0.9
+    },
+    {
+     "type": "sparks",
+     "ramp": "fire",
+     "origin": [
+      45,
+      47
+     ],
+     "count": 8,
+     "angle": 45,
+     "spread": 150,
+     "speed": 45,
+     "lifeMs": 200,
+     "length": 3
+    }
+   ],
+   "ramps": {
+    "fire": [
+     "white",
+     "gold",
+     "ember"
+    ]
+   }
+  }
+ ]
+}

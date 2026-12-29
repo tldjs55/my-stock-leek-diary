@@ -1,0 +1,145 @@
+[
+    {
+        "Symbol": "2330",
+        "Name": "台積電",
+        "Market": "台股",
+        "Transactions": [
+            {
+                "Date": "2024-08-05",
+                "Type": "買入",
+                "Price": 815.0,
+                "Quantity": 100,
+                "Note": "全世界都在跌，但晶片還是得找它做",
+                "NoteDate": "2024-08-05"
+            },
+            {
+                "Date": "2025-04-09",
+                "Type": "買入",
+                "Price": 785.0,
+                "Quantity": 50,
+                "Note": "關稅嚇死人，手抖著按下去",
+                "NoteDate": "2025-04-09"
+            },
+            {
+                "Date": "2025-08-04",
+                "Type": "賣出",
+                "Price": 1135.0,
+                "Quantity": 40,
+                "Note": "賺夠了，先入袋為安",
+                "NoteDate": "2025-08-04"
+            }
+        ]
+    },
+    {
+        "Symbol": "2317",
+        "Name": "鴻海",
+        "Market": "台股",
+        "Transactions": [
+            {
+                "Date": "2024-07-08",
+                "Type": "買入",
+                "Price": 226.5,
+                "Quantity": 300,
+                "Note": "AI 伺服器大家都在講，再不買就來不及了",
+                "NoteDate": "2024-07-08"
+            },
+            {
+                "Date": "2025-04-10",
+                "Type": "賣出",
+                "Price": 123.5,
+                "Quantity": 100,
+                "Note": "受不了了，先跑一半",
+                "NoteDate": "2025-04-10"
+            }
+        ]
+    },
+    {
+        "Symbol": "2002",
+        "Name": "中鋼",
+        "Market": "台股",
+        "Transactions": [
+            {
+                "Date": "2024-10-08",
+                "Type": "買入",
+                "Price": 23.7,
+                "Quantity": 2000,
+                "Note": "同事說鋼價要回來了，放著領股利也好",
+                "NoteDate": "2024-10-08"
+            }
+        ]
+    },
+    {
+        "Symbol": "NKE",
+        "Name": "Nike",
+        "Market": "美股",
+        "Transactions": [
+            {
+                "Date": "2025-08-20",
+                "Type": "買入",
+                "Price": 76.26,
+                "Quantity": 20,
+                "Note": "新聞說換了執行長就會反彈",
+                "NoteDate": "2025-08-20"
+            }
+        ]
+    },
+    {
+        "Symbol": "NVDA",
+        "Name": "NVIDIA",
+        "Market": "美股",
+        "Transactions": [
+            {
+                "Date": "2024-06-20",
+                "Type": "買入",
+                "Price": 130.78,
+                "Quantity": 20,
+                "Note": "都漲成這樣了，不上車會後悔一輩子",
+                "NoteDate": "2024-06-20"
+            },
+            {
+                "Date": "2025-01-28",
+                "Type": "買入",
+                "Price": 128.99,
+                "Quantity": 20,
+                "Note": "DeepSeek 嚇出來的低點？賭一把",
+                "NoteDate": "2025-01-28"
+            }
+        ]
+    },
+    {
+        "Symbol": "INTC",
+        "Name": "Intel",
+        "Market": "美股",
+        "Transactions": [
+            {
+                "Date": "2024-07-15",
+                "Type": "買入",
+                "Price": 34.46,
+                "Quantity": 60,
+                "Note": "學長說一定會反彈",
+                "NoteDate": "2024-07-15"
+            }
+        ]
+    },
+    {
+        "Symbol": "AAPL",
+        "Name": "Apple",
+        "Market": "美股",
+        "Transactions": [
+            {
+                "Date": "2024-10-15",
+                "Type": "買入",
+                "Price": 233.85,
+                "Quantity": 15,
+                "Note": "換機潮加上服務營收，抱著就好",
+                "NoteDate": "2024-10-15"
+            },
+            {
+                "Date": "2025-12-01",
+                "Type": "買入",
+                "Price": 283.1,
+                "Quantity": 5
+            }
+        ]
+    }
+]

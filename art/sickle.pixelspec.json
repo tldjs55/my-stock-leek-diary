@@ -1,0 +1,51 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "sickle",
+ "canvas": [
+  12,
+  12
+ ],
+ "anchor_px": [
+  6,
+  9
+ ],
+ "palette": {
+  "k": "#3A2417",
+  "W": "#FFFFFF",
+  "m": "#D3DFE5",
+  "M": "#8C9EA8",
+  "n": "#C98B51",
+  "N": "#8F5A2E",
+  "f": "#56656C"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "layers": [
+  {
+   "name": "whole",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": [
+    "..mmmm...",
+    ".mWWWmm..",
+    "mW...mm..",
+    "W.....m..",
+    "......m..",
+    ".....mm..",
+    ".....f...",
+    ".....n...",
+    ".....n...",
+    ".....N..."
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "name": "carry"
+  }
+ ]
+}

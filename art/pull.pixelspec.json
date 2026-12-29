@@ -1,0 +1,324 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "pull",
+ "canvas": [
+  56,
+  40
+ ],
+ "anchor_px": [
+  16,
+  37
+ ],
+ "palette": {
+  "k": "#3A2417",
+  "y": "#FCE79A",
+  "h": "#F2C95C",
+  "H": "#C9963A",
+  "R": "#CF4B3E",
+  "Q": "#96322A",
+  "g": "#7ED063",
+  "G": "#58A64E",
+  "s": "#FAD6AC",
+  "S": "#DDA277",
+  "p": "#F0927E",
+  "e": "#33201A",
+  "o": "#8A5630",
+  "O": "#5E3820",
+  "r": "#E8705F",
+  "q": "#B5483C",
+  "b": "#5488C7",
+  "B": "#38639C",
+  "w": "#FBF9E4",
+  "P": "#294B7A",
+  "t": "#8A5630",
+  "T": "#5E3820",
+  "W": "#FFFFFF",
+  "m": "#D3DFE5",
+  "M": "#8C9EA8",
+  "n": "#E3D6A8",
+  "N": "#8F5A2E",
+  "f": "#56656C",
+  "v": "#CFDDAE"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "head_side": [
+   "ooooossssss.",
+   "ooooossssss.",
+   "oooossssess.",
+   "oooossssesss",
+   ".ooossspps..",
+   "..ssssssss..",
+   "...SSSSss..."
+  ],
+  "body_side": [
+   "...rrrrrq...",
+   "...rbbrrq...",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "legs_side": [
+   "...bbbbB....",
+   "...bbbbB....",
+   "...bbbbB....",
+   "...ttttT....",
+   "...tttttT..."
+  ],
+  "legs_fore": [
+   "...bbbbbb...",
+   "..PPP.bbbb..",
+   ".PPP...bbb..",
+   ".TTT...ttt..",
+   "TTT....tttt."
+  ],
+  "hat": [
+   ".....yyyyyhhh.....",
+   "....yyyhhhhhHH....",
+   "....yyhhhhhhHH....",
+   "....RRRRRRRRQQ....",
+   ".yyyyyhhhhhhhhHHH.",
+   "yyyhhhhhhhhhhhhHHH",
+   "..HHHHHHHHHHHHHH.."
+  ],
+  "grab": [
+   "rrr.....",
+   "rrrrr...",
+   "..qrrrs.",
+   "....qqss",
+   ".....SS."
+  ],
+  "tug": [
+   "rrrr....",
+   "qrrrrrss",
+   "..qqqqSS"
+  ],
+  "lift": [
+   ".......ss",
+   "......rss",
+   ".....rrq.",
+   "....rrq..",
+   "..rrrq...",
+   ".rrrq....",
+   ".rrq....."
+  ],
+  "bend": [
+   "..bbbbbb....",
+   ".bbbbbbbb...",
+   ".bbb..bbb...",
+   ".ttt..tttT..",
+   ".tttt.ttttT."
+  ],
+  "root_in": [
+   "g.g.g",
+   "GgGgG",
+   "wWwWw",
+   "wwwwv"
+  ],
+  "root": [
+   "g.g.g",
+   "GgGgG",
+   "wWwWw",
+   "wwwwv",
+   ".wwv.",
+   "n.n.n",
+   "n..n.",
+   ".n..n"
+  ]
+ },
+ "layers": [
+  {
+   "name": "legs",
+   "z": 0,
+   "origin": [
+    10,
+    31
+   ],
+   "rows": "legs_side"
+  },
+  {
+   "name": "body",
+   "z": 1,
+   "origin": [
+    10,
+    25
+   ],
+   "rows": "body_side"
+  },
+  {
+   "name": "head",
+   "z": 2,
+   "origin": [
+    10,
+    18
+   ],
+   "rows": "head_side"
+  },
+  {
+   "name": "hat",
+   "z": 4,
+   "origin": [
+    7,
+    11
+   ],
+   "rows": "hat"
+  },
+  {
+   "name": "leaf",
+   "z": 5,
+   "origin": [
+    13,
+    9
+   ],
+   "rows": [
+    "g...g.",
+    ".gGg.."
+   ]
+  },
+  {
+   "name": "root",
+   "z": 6,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "root_in"
+  },
+  {
+   "name": "arm",
+   "z": 7,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "grab"
+  }
+ ],
+ "frames": [
+  {
+   "name": "pull-1",
+   "layers": {
+    "body": {
+     "dx": 4,
+     "dy": 4
+    },
+    "head": {
+     "dx": 4,
+     "dy": 4
+    },
+    "hat": {
+     "dx": 4,
+     "dy": 4
+    },
+    "leaf": {
+     "dx": 4,
+     "dy": 4
+    },
+    "legs": {
+     "rows": "bend"
+    },
+    "arm": {
+     "rows": "grab",
+     "dx": 21,
+     "dy": 28
+    },
+    "root": {
+     "rows": "root_in",
+     "dx": 28,
+     "dy": 30
+    }
+   }
+  },
+  {
+   "name": "pull-2",
+   "layers": {
+    "body": {
+     "dx": 0,
+     "dy": 3
+    },
+    "head": {
+     "dx": 0,
+     "dy": 3
+    },
+    "hat": {
+     "dx": 0,
+     "dy": 3
+    },
+    "leaf": {
+     "dx": 0,
+     "dy": 3
+    },
+    "legs": {
+     "rows": "legs_fore"
+    },
+    "arm": {
+     "rows": "tug",
+     "dx": 18,
+     "dy": 29
+    },
+    "root": {
+     "rows": "root_in",
+     "dx": 27,
+     "dy": 29
+    }
+   }
+  },
+  {
+   "name": "pull-3",
+   "layers": {
+    "body": {
+     "dx": 0,
+     "dy": 0
+    },
+    "head": {
+     "dx": 0,
+     "dy": 0
+    },
+    "hat": {
+     "dx": 0,
+     "dy": 0
+    },
+    "leaf": {
+     "dx": 0,
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "arm": {
+     "rows": "lift",
+     "dx": 17,
+     "dy": 20
+    },
+    "root": {
+     "rows": "root",
+     "dx": 24,
+     "dy": 12
+    }
+   }
+  }
+ ],
+ "clips": {
+  "pull": {
+   "frames": [
+    "pull-1",
+    "pull-2",
+    "pull-1",
+    "pull-2",
+    "pull-3"
+   ],
+   "duration_ms": [
+    200,
+    170,
+    110,
+    230,
+    600
+   ],
+   "loop": false
+  }
+ }
+}

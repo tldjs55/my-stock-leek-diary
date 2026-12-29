@@ -1,0 +1,27 @@
+{
+  "schema": "codeart2d.fx.v1", "canvas": [96, 96], "origin": [48, 60],
+  "palette": {"white": "#ffffff", "cream": "#fff3b8", "gold": "#ffd65c", "amber": "#e8a12c", "rust": "#a8621c", "pink": "#ffb9cf", "rose": "#e8729a", "mint": "#c9f29a", "leaf": "#6dbd58"},
+  "effects": [
+    {"id": "bloom", "durationMs": 600, "impactMs": 50, "seed": 11,
+     "ramps": {"petal": ["white", "pink", "rose"], "green": ["mint", "leaf"]},
+     "primitives": [
+       {"type": "ring", "ramp": "petal", "origin": [48, 60], "atMs": 0, "radius": [4, 20], "width": [3, 1], "lifeMs": 300},
+       {"type": "sparks", "ramp": "petal", "origin": [48, 58], "atMs": 0, "count": 12, "angle": -90, "spread": 200, "speed": 62, "lifeMs": 540, "length": 3, "width": 2, "gravity": 70},
+       {"type": "sparks", "ramp": "green", "origin": [48, 60], "atMs": 0, "count": 7, "angle": -90, "spread": 160, "speed": 44, "lifeMs": 440, "length": 3, "gravity": 110}
+     ]},
+    {"id": "gold", "durationMs": 800, "impactMs": 50, "seed": 23,
+     "ramps": {"shine": ["white", "cream", "gold", "amber", "rust"]},
+     "primitives": [
+       {"type": "flash", "ramp": "shine", "origin": [48, 58], "atMs": 0, "radius": 5, "rays": 8, "rayLength": 26, "lifeMs": 200},
+       {"type": "ring", "ramp": "shine", "origin": [48, 58], "atMs": 0, "radius": [6, 32], "width": [5, 1], "lifeMs": 380},
+       {"type": "sparks", "ramp": "shine", "origin": [48, 56], "atMs": 0, "count": 18, "angle": -90, "spread": 300, "speed": 72, "lifeMs": 620, "length": 5, "width": 2, "gravity": 50}
+     ]},
+    {"id": "firework", "durationMs": 700, "impactMs": 50, "seed": 37,
+     "ramps": {"shine": ["white", "cream", "gold", "amber"], "rosy": ["white", "pink", "rose"]},
+     "primitives": [
+       {"type": "flash", "ramp": "shine", "origin": [48, 44], "atMs": 0, "radius": 5, "rays": 4, "rayLength": 12, "lifeMs": 150},
+       {"type": "sparks", "ramp": "shine", "origin": [48, 44], "atMs": 0, "count": 16, "angle": 0, "spread": 360, "speed": 58, "lifeMs": 620, "length": 4, "width": 2, "gravity": 40},
+       {"type": "sparks", "ramp": "rosy", "origin": [48, 44], "atMs": 50, "count": 12, "angle": 15, "spread": 360, "speed": 36, "lifeMs": 540, "length": 3, "width": 2, "gravity": 40}
+     ]}
+  ]
+}

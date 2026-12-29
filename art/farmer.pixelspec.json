@@ -1,0 +1,1523 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "farmer",
+ "canvas": [
+  40,
+  30
+ ],
+ "anchor_px": [
+  20,
+  29
+ ],
+ "palette": {
+  "k": "#3A2417",
+  "y": "#FCE79A",
+  "h": "#F2C95C",
+  "H": "#C9963A",
+  "R": "#CF4B3E",
+  "Q": "#96322A",
+  "g": "#7ED063",
+  "G": "#3F8F3E",
+  "s": "#FAD6AC",
+  "S": "#DDA277",
+  "p": "#F0927E",
+  "e": "#33201A",
+  "o": "#8A5630",
+  "O": "#5E3820",
+  "r": "#E8705F",
+  "q": "#B5483C",
+  "b": "#5488C7",
+  "B": "#38639C",
+  "w": "#FFE38A",
+  "P": "#294B7A",
+  "t": "#8A5630",
+  "T": "#5E3820",
+  "W": "#FFFFFF",
+  "m": "#D3DFE5",
+  "M": "#8C9EA8",
+  "n": "#C98B51",
+  "N": "#8F5A2E",
+  "f": "#56656C"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "blade_side": [
+   "...mmm..",
+   "..mWWWm.",
+   ".mWm..mm",
+   ".mm....m",
+   "nnf....m",
+   "nn......"
+  ],
+  "head_front": [
+   "oossssssssSo",
+   "osssssssssSo",
+   "ossessssesSo",
+   "ossessssesSo",
+   "osppssssppSo",
+   ".ssssSSssss.",
+   "..sssssSSS.."
+  ],
+  "head_blink": [
+   "oossssssssSo",
+   "osssssssssSo",
+   "osssssssssSo",
+   "ossessssesSo",
+   "osppssssppSo",
+   ".ssssSSssss.",
+   "..sssssSSS.."
+  ],
+  "head_back": [
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   ".ooooooooOO.",
+   "..oooooOOO.."
+  ],
+  "head_side": [
+   "ooooossssss.",
+   "ooooossssss.",
+   "oooossssess.",
+   "oooossssesss",
+   ".ooossspps..",
+   "..ssssssss..",
+   "...SSSSss..."
+  ],
+  "head_dr": [
+   "ooossssssss.",
+   "oossssssssS.",
+   "oosssessesS.",
+   "oosssessesS.",
+   "oosspsssspS.",
+   ".osssSSssS..",
+   "...ssssSS..."
+  ],
+  "head_ur": [
+   "oooooooooOO.",
+   "ooooooooOss.",
+   "ooooooooOss.",
+   "ooooooooOss.",
+   "ooooooooOsS.",
+   ".oooooooOS..",
+   "..oooooOO..."
+  ],
+  "body_dr": [
+   "..rrrrrrqq..",
+   ".rrrbrrrbqq.",
+   "rrrbbbbbbBqq",
+   "rrbbbwbbwBqq",
+   "ssbbbbbbbBSS",
+   "..bbbbbbbB.."
+  ],
+  "body_ur": [
+   "..rrrrrrqq..",
+   ".rrrbrrBqqq.",
+   "rrrrrbBqqqqq",
+   "rrbbbbbbbBqq",
+   "ssbbbbbbbBSS",
+   "..bbbbbbbB.."
+  ],
+  "legs_d": [
+   "..bbb.bbB...",
+   "..bbb.bbB...",
+   "..bbb.bbB...",
+   "..ttt.ttT...",
+   "..tttt.tttT."
+  ],
+  "legs_da": [
+   "..bbbbbbB...",
+   "..PPP.bbbB..",
+   ".PPP..bbbB..",
+   ".TTT..tttt..",
+   "......ttttT."
+  ],
+  "legs_db": [
+   "..bbbbbbB...",
+   "..bbb.PPP...",
+   ".bbb...PPP..",
+   ".ttt...TTT..",
+   ".tttt......."
+  ],
+  "body_front": [
+   "..rrrrrrqq..",
+   ".rrbrrrrBqq.",
+   "rrrbbbbbBqqq",
+   "rrbbwbbwBBqq",
+   "ssbbbbbbBBSS",
+   "..bbbbbbBB.."
+  ],
+  "body_cheer": [
+   "..rrrrrrqq..",
+   "..rbrrrrBq..",
+   "..rbbbbbBq..",
+   "..bbwbbwBB..",
+   "..bbbbbbBB..",
+   "..bbbbbbBB.."
+  ],
+  "body_back": [
+   "..rrrrrrqq..",
+   ".rrbrrrrBqq.",
+   "rrrrbrrBqqqq",
+   "rrbbbbbbBBqq",
+   "ssbbbbbbBBSS",
+   "..bbbbbbBB.."
+  ],
+  "body_side": [
+   "...rrrrrq...",
+   "...rbbrrq...",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "legs_front": [
+   "..bbb..bBB..",
+   "..bbb..bBB..",
+   "..bbb..bBB..",
+   "..ttt..tTT..",
+   ".tttt..tTTT."
+  ],
+  "legs_step": [
+   "..bbb..bBB..",
+   "..bbb..bBB..",
+   "..ttt..bBB..",
+   ".tttt..tTT..",
+   ".......tTTT."
+  ],
+  "legs_side": [
+   "...bbbbB....",
+   "...bbbbB....",
+   "...bbbbB....",
+   "...ttttT....",
+   "...tttttT..."
+  ],
+  "legs_fore": [
+   "...bbbbbb...",
+   "..PPP.bbbb..",
+   ".PPP...bbb..",
+   ".TTT...ttt..",
+   "TTT....tttt."
+  ],
+  "legs_rear": [
+   "...bbbbbb...",
+   "..bbb.PPPP..",
+   ".bbb...PPP..",
+   ".ttt...TTT..",
+   "ttt....TTTT."
+  ],
+  "arm": [
+   "rrq",
+   "rrq",
+   "rrq",
+   "ssS"
+  ],
+  "arm_out": [
+   "rrrrrss",
+   "qqqqqSS"
+  ],
+  "arm_hold": [
+   "rrq...",
+   "rrrq..",
+   ".qrrss",
+   "...qSS"
+  ],
+  "arm_raise": [
+   "ss..",
+   "ss..",
+   "rr..",
+   "rr..",
+   "rr..",
+   "rr..",
+   "rr..",
+   "rr..",
+   ".rrr",
+   "..rr"
+  ],
+  "arms_up": [
+   "ss............ss",
+   "ss............SS",
+   "rr............qq",
+   "rr............qq",
+   "rr............qq",
+   "rr............qq",
+   "rr............qq",
+   "rr............qq",
+   ".rrr........qqq.",
+   "..rr........qq.."
+  ],
+  "hat": [
+   ".....yyyyyhhh.....",
+   "....yyyhhhhhHH....",
+   "....yyhhhhhhHH....",
+   "....RRRRRRRRQQ....",
+   ".yyyyyhhhhhhhhHHH.",
+   "yyyhhhhhhhhhhhhHHH",
+   "..HHHHHHHHHHHHHH.."
+  ],
+  "body_one": [
+   "..rrrrrrqq..",
+   "..rbrrrrBqq.",
+   "..rbbbbbBqqq",
+   "..bbwbbwBBqq",
+   "..bbbbbbBBSS",
+   "..bbbbbbBB.."
+  ]
+ },
+ "layers": [
+  {
+   "name": "legs",
+   "z": 0,
+   "origin": [
+    14,
+    23
+   ],
+   "rows": "legs_front"
+  },
+  {
+   "name": "blade",
+   "z": 0.5,
+   "origin": [
+    24,
+    21
+   ],
+   "rows": [
+    ".....mWWm..",
+    "....mWWWWm.",
+    "...mmm...mm",
+    "..fmm.....m",
+    ".nnf......m",
+    "nn........."
+   ],
+   "hidden": true
+  },
+  {
+   "name": "body",
+   "z": 1,
+   "origin": [
+    14,
+    17
+   ],
+   "rows": "body_front"
+  },
+  {
+   "name": "head",
+   "z": 2,
+   "origin": [
+    14,
+    10
+   ],
+   "rows": "head_front"
+  },
+  {
+   "name": "arm",
+   "z": 3,
+   "origin": [
+    19,
+    18
+   ],
+   "rows": "arm",
+   "hidden": true
+  },
+  {
+   "name": "hat",
+   "z": 4,
+   "origin": [
+    11,
+    3
+   ],
+   "rows": "hat"
+  },
+  {
+   "name": "leaf",
+   "z": 5,
+   "origin": [
+    17,
+    1
+   ],
+   "rows": [
+    "g...g.",
+    ".gGg.."
+   ]
+  },
+  {
+   "name": "up",
+   "z": 6,
+   "origin": [
+    12,
+    8
+   ],
+   "rows": "arm_raise",
+   "hidden": true
+  }
+ ],
+ "frames": [
+  {
+   "name": "down",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "down-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "down-blink",
+   "layers": {
+    "head": {
+     "rows": "head_blink",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "down-a",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "down-b",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step",
+     "mirror": true
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "up-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up-a",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up-b",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step",
+     "mirror": true
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "right",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "arm": {
+     "hidden": false,
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "right-a",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_fore"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "dy": 1,
+     "dx": -3
+    }
+   }
+  },
+  {
+   "name": "right-b",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_rear"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "dy": 1,
+     "dx": 2
+    }
+   }
+  },
+  {
+   "name": "down-right",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "down-right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "down-right-a",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "down-right-b",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_db"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up-right",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    }
+   }
+  },
+  {
+   "name": "up-right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up-right-a",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "up-right-b",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_db"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    }
+   }
+  },
+  {
+   "name": "armed-down",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-blink",
+   "layers": {
+    "head": {
+     "rows": "head_blink",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-a",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-b",
+   "layers": {
+    "head": {
+     "rows": "head_front",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_front",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step",
+     "mirror": true
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-a",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-b",
+   "layers": {
+    "head": {
+     "rows": "head_back",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_back",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_step",
+     "mirror": true
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-right",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "arm": {
+     "hidden": false,
+     "rows": "arm_hold",
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 0,
+     "dy": -5
+    }
+   }
+  },
+  {
+   "name": "armed-right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "rows": "arm_hold",
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 0,
+     "dy": -5
+    }
+   }
+  },
+  {
+   "name": "armed-right-a",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_fore"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "rows": "arm_hold",
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 0,
+     "dy": -4
+    }
+   }
+  },
+  {
+   "name": "armed-right-b",
+   "layers": {
+    "head": {
+     "rows": "head_side",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_side",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_rear"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "arm": {
+     "hidden": false,
+     "rows": "arm_hold",
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 0,
+     "dy": -4
+    }
+   }
+  },
+  {
+   "name": "armed-down-right",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-right-a",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-down-right-b",
+   "layers": {
+    "head": {
+     "rows": "head_dr",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_dr",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_db"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-right",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 0
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-right-breathe",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -4,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-right-a",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "armed-up-right-b",
+   "layers": {
+    "head": {
+     "rows": "head_ur",
+     "dy": 1
+    },
+    "body": {
+     "rows": "body_ur",
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_db"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "blade": {
+     "hidden": false,
+     "dx": 1,
+     "dy": -3,
+     "rows": "blade_side"
+    }
+   }
+  },
+  {
+   "name": "cheer",
+   "layers": {
+    "head": {
+     "rows": "head_front"
+    },
+    "body": {
+     "rows": "body_one"
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "up": {
+     "hidden": false
+    },
+    "blade": {
+     "hidden": false,
+     "rows": "blade_side",
+     "dx": 1,
+     "dy": -4
+    }
+   }
+  }
+ ],
+ "clips": {
+  "walk_down": {
+   "frames": [
+    "down-a",
+    "down",
+    "down-b",
+    "down"
+   ],
+   "duration_ms": 120,
+   "loop": true
+  },
+  "walk_down-right": {
+   "frames": [
+    "down-right-a",
+    "down-right",
+    "down-right-b",
+    "down-right"
+   ],
+   "duration_ms": 120,
+   "loop": true
+  },
+  "walk_right": {
+   "frames": [
+    "right-a",
+    "right",
+    "right-b",
+    "right"
+   ],
+   "duration_ms": 120,
+   "loop": true
+  },
+  "walk_up-right": {
+   "frames": [
+    "up-right-a",
+    "up-right",
+    "up-right-b",
+    "up-right"
+   ],
+   "duration_ms": 120,
+   "loop": true
+  },
+  "walk_up": {
+   "frames": [
+    "up-a",
+    "up",
+    "up-b",
+    "up"
+   ],
+   "duration_ms": 120,
+   "loop": true
+  }
+ }
+}

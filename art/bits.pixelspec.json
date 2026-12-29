@@ -1,0 +1,180 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "bits",
+ "canvas": [
+  8,
+  8
+ ],
+ "anchor_px": [
+  4,
+  4
+ ],
+ "palette": {
+  "a": "#8a5414",
+  "b": "#ffd65c",
+  "c": "#fff3b8",
+  "d": "#e8a12c",
+  "e": "#94702f",
+  "f": "#cda550",
+  "g": "#ffffff",
+  "h": "#ffb9cf"
+ },
+ "poses": {
+  "coin-0": [
+   ".aaaa.",
+   "abbbba",
+   "abcbda",
+   "abcbda",
+   "abcbda",
+   "abbbda",
+   ".addd."
+  ],
+  "coin-1": [
+   "..aa..",
+   ".abba.",
+   ".acba.",
+   ".acda.",
+   ".acda.",
+   ".abda.",
+   "..dd.."
+  ],
+  "coin-2": [
+   "..ab..",
+   "..ab..",
+   "..cd..",
+   "..cd..",
+   "..cd..",
+   "..ab..",
+   "..dd.."
+  ],
+  "leaf-0": [
+   "....fe",
+   "..ffee",
+   ".ffe..",
+   "ee...."
+  ],
+  "leaf-1": [
+   "ee....",
+   ".ffe..",
+   "..ffe.",
+   "....ee"
+  ],
+  "petal-0": [
+   ".gg.",
+   "ggg.",
+   ".hg."
+  ],
+  "petal-1": [
+   "gg..",
+   ".ggh",
+   ".gg."
+  ]
+ },
+ "layers": [
+  {
+   "name": "bit",
+   "origin": [
+    1,
+    0
+   ],
+   "rows": "coin-0"
+  }
+ ],
+ "frames": [
+  {
+   "name": "coin-0",
+   "layers": {
+    "bit": {
+     "rows": "coin-0"
+    }
+   }
+  },
+  {
+   "name": "coin-1",
+   "layers": {
+    "bit": {
+     "rows": "coin-1"
+    }
+   }
+  },
+  {
+   "name": "coin-2",
+   "layers": {
+    "bit": {
+     "rows": "coin-2"
+    }
+   }
+  },
+  {
+   "name": "leaf-0",
+   "layers": {
+    "bit": {
+     "rows": "leaf-0"
+    }
+   }
+  },
+  {
+   "name": "leaf-1",
+   "layers": {
+    "bit": {
+     "rows": "leaf-1"
+    }
+   }
+  },
+  {
+   "name": "petal-0",
+   "layers": {
+    "bit": {
+     "rows": "petal-0"
+    }
+   }
+  },
+  {
+   "name": "petal-1",
+   "layers": {
+    "bit": {
+     "rows": "petal-1"
+    }
+   }
+  }
+ ],
+ "clips": {
+  "coin": {
+   "frames": [
+    "coin-0",
+    "coin-1",
+    "coin-2",
+    "coin-1"
+   ],
+   "duration_ms": [
+    80,
+    80,
+    80,
+    80
+   ],
+   "loop": true
+  },
+  "leaf": {
+   "frames": [
+    "leaf-0",
+    "leaf-1"
+   ],
+   "duration_ms": [
+    180,
+    180
+   ],
+   "loop": true
+  },
+  "petal": {
+   "frames": [
+    "petal-0",
+    "petal-1"
+   ],
+   "duration_ms": [
+    200,
+    200
+   ],
+   "loop": true
+  }
+ }
+}

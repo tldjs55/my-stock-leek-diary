@@ -1,0 +1,14 @@
+{
+  "schema": "codeart2d.fx.v1",
+  "canvas": [56, 40],
+  "origin": [16, 37],
+  "palette": {"white": "#ffffff", "ice": "#d3eef5", "blue": "#8fc6d8", "leaf": "#a6e283", "green": "#5db04f"},
+  "effects": [
+    {"id": "slash", "durationMs": 300, "impactMs": 100, "seed": 7,
+     "ramps": {"blade": ["white", "ice", "blue"], "leaf": ["leaf", "green"]},
+     "primitives": [
+       {"type": "slash", "ramp": "blade", "center": [26, 19], "radius": 14, "from": -120, "to": 50, "width": 6, "trail": 0.8},
+       {"type": "sparks", "ramp": "leaf", "origin": [36, 29], "count": 7, "angle": -60, "spread": 150, "speed": 45, "lifeMs": 190, "length": 2, "gravity": 90}
+     ]}
+  ]
+}

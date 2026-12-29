@@ -1,0 +1,75 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "lantern",
+ "canvas": [
+  7,
+  8
+ ],
+ "anchor_px": [
+  3,
+  7
+ ],
+ "palette": {
+  "~": "#3A2417",
+  "m": "#8A6A4A",
+  "n": "#C08A50",
+  "k": "#5B4433",
+  "j": "#7C4D27",
+  "a": "#7E979C",
+  "b": "#A9C0C2",
+  "g": "#D8E8E6",
+  "d": "#FFB84A",
+  "e": "#FFDF7A",
+  "f": "#FFF8D8"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "~"
+ },
+ "poses": {
+  "off": [
+   "..m..",
+   ".m.m.",
+   "kmmmk",
+   "kagbk",
+   "kggbk",
+   "kmmmk"
+  ],
+  "on": [
+   "..m..",
+   ".m.m.",
+   "kmmmk",
+   "kdfek",
+   "kffek",
+   "kmmmk"
+  ]
+ },
+ "layers": [
+  {
+   "name": "art",
+   "origin": [
+    1,
+    1
+   ],
+   "rows": "off"
+  }
+ ],
+ "frames": [
+  {
+   "name": "off",
+   "layers": {
+    "art": {
+     "rows": "off"
+    }
+   }
+  },
+  {
+   "name": "on",
+   "layers": {
+    "art": {
+     "rows": "on"
+    }
+   }
+  }
+ ]
+}

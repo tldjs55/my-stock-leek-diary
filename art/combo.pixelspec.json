@@ -1,0 +1,886 @@
+{
+ "schema": "codeart2d.pixelspec.v1",
+ "name": "combo",
+ "canvas": [
+  56,
+  44
+ ],
+ "anchor_px": [
+  28,
+  36
+ ],
+ "palette": {
+  "k": "#3A2417",
+  "y": "#FCE79A",
+  "h": "#F2C95C",
+  "H": "#C9963A",
+  "R": "#CF4B3E",
+  "Q": "#96322A",
+  "g": "#7ED063",
+  "G": "#3F8F3E",
+  "s": "#FAD6AC",
+  "S": "#DDA277",
+  "p": "#F0927E",
+  "e": "#33201A",
+  "o": "#8A5630",
+  "O": "#5E3820",
+  "r": "#E8705F",
+  "q": "#B5483C",
+  "b": "#5488C7",
+  "B": "#38639C",
+  "w": "#FFE38A",
+  "P": "#294B7A",
+  "t": "#8A5630",
+  "T": "#5E3820",
+  "W": "#FFFFFF",
+  "m": "#D3DFE5",
+  "M": "#8C9EA8",
+  "n": "#C98B51",
+  "N": "#8F5A2E",
+  "f": "#56656C"
+ },
+ "outline": {
+  "mode": "solid",
+  "color": "k"
+ },
+ "poses": {
+  "head_front": [
+   "oossssssssSo",
+   "osssssssssSo",
+   "ossessssesSo",
+   "ossessssesSo",
+   "osppssssppSo",
+   ".ssssSSssss.",
+   "..sssssSSS.."
+  ],
+  "head_back": [
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   "ooooooooooOO",
+   ".ooooooooOO.",
+   "..oooooOOO.."
+  ],
+  "head_side": [
+   "ooooossssss.",
+   "ooooossssss.",
+   "oooossssess.",
+   "oooossssesss",
+   ".ooossspps..",
+   "..ssssssss..",
+   "...SSSSss..."
+  ],
+  "head_dr": [
+   "ooossssssss.",
+   "oossssssssS.",
+   "oosssessesS.",
+   "oosssessesS.",
+   "oosspsssspS.",
+   ".osssSSssS..",
+   "...ssssSS..."
+  ],
+  "head_ur": [
+   "oooooooooOO.",
+   "ooooooooOss.",
+   "ooooooooOss.",
+   "ooooooooOss.",
+   "ooooooooOsS.",
+   ".oooooooOS..",
+   "..oooooOO..."
+  ],
+  "body_side": [
+   "...rrrrrq...",
+   "...rbbrrq...",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "legs_front": [
+   "..bbb..bBB..",
+   "..bbb..bBB..",
+   "..bbb..bBB..",
+   "..ttt..tTT..",
+   ".tttt..tTTT."
+  ],
+  "legs_side": [
+   "...bbbbB....",
+   "...bbbbB....",
+   "...bbbbB....",
+   "...ttttT....",
+   "...tttttT..."
+  ],
+  "legs_fore": [
+   "...bbbbbb...",
+   "..PPP.bbbb..",
+   ".PPP...bbb..",
+   ".TTT...ttt..",
+   "TTT....tttt."
+  ],
+  "legs_d": [
+   "..bbb.bbB...",
+   "..bbb.bbB...",
+   "..bbb.bbB...",
+   "..ttt.ttT...",
+   "..tttt.tttT."
+  ],
+  "legs_da": [
+   "..bbbbbbB...",
+   "..PPP.bbbB..",
+   ".PPP..bbbB..",
+   ".TTT..tttt..",
+   "......ttttT."
+  ],
+  "hat": [
+   ".....yyyyyhhh.....",
+   "....yyyhhhhhHH....",
+   "....yyhhhhhhHH....",
+   "....RRRRRRRRQQ....",
+   ".yyyyyhhhhhhhhHHH.",
+   "yyyhhhhhhhhhhhhHHH",
+   "..HHHHHHHHHHHHHH.."
+  ],
+  "blade_side": [
+   "...mmm..",
+   "..mWWWm.",
+   ".mWm..mm",
+   ".mm....m",
+   "nnf....m",
+   "nn......"
+  ],
+  "arm_up": [
+   ".......ss",
+   "......rss",
+   ".....rrq.",
+   "....rrq..",
+   "..rrrq...",
+   ".rrrq....",
+   ".rrq....."
+  ],
+  "arm_low": [
+   "rrr...",
+   "qrrr..",
+   ".qqrss",
+   "...qSS"
+  ],
+  "arm_out": [
+   "rrrrrss",
+   "qqqqqSS"
+  ],
+  "up": [
+   "....mWWWm...",
+   "..mWWmmmmm..",
+   ".mWm....mmm.",
+   ".Wm.......mm",
+   "mmm........m",
+   "mm..........",
+   ".mf.........",
+   "..ff........",
+   "..nn........",
+   "..nN........",
+   "..nN........"
+  ],
+  "out": [
+   "........mWWWWm....",
+   "......mWWmmmmmm...",
+   ".....mm.......mm..",
+   "nnnnff.........m..",
+   "NNNNff........mm..",
+   "............mmmm..",
+   "..........mmm....."
+  ],
+  "low": [
+   ".....mWWm..",
+   "....mWWWWm.",
+   "...mmm...mm",
+   "..fmm.....m",
+   ".nnf......m",
+   "nn........."
+  ],
+  "front": [
+   "..rrrrrrqq..",
+   ".rrbrrrrBq..",
+   "rrrbbbbbBq..",
+   "rrbbwbbwBB..",
+   "ssbbbbbbBB..",
+   "..bbbbbbBB.."
+  ],
+  "back": [
+   "..rrrrrrqq..",
+   ".rrbrrrrBq..",
+   "rrrrbrrBqq..",
+   "rrbbbbbbBB..",
+   "ssbbbbbbBB..",
+   "..bbbbbbBB.."
+  ],
+  "dr": [
+   "..rrrrrrqq..",
+   ".rrrbrrrbq..",
+   "rrrbbbbbbB..",
+   "rrbbbwbbwB..",
+   "ssbbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "ur": [
+   "..rrrrrrqq..",
+   ".rrrbrrBqq..",
+   "rrrrrbBqqq..",
+   "rrbbbbbbbB..",
+   "ssbbbbbbbB..",
+   "..bbbbbbbB.."
+  ],
+  "raise": [
+   "..ss",
+   "..SS",
+   "..qq",
+   "..qq",
+   "..qq",
+   "..qq",
+   "..qq",
+   "..qq",
+   ".qqq",
+   "qq.."
+  ],
+  "cross": [
+   ".....qq",
+   "..qqqq.",
+   "ssqq..."
+  ],
+  "down": [
+   "qq",
+   "qq",
+   "qq",
+   "ss"
+  ]
+ },
+ "layers": [
+  {
+   "name": "sickle_back",
+   "z": -2,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "up",
+   "hidden": true
+  },
+  {
+   "name": "arm_back",
+   "z": -1,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "arm_up",
+   "hidden": true
+  },
+  {
+   "name": "legs",
+   "z": 0,
+   "origin": [
+    22,
+    30
+   ],
+   "rows": "legs_side"
+  },
+  {
+   "name": "body",
+   "z": 1,
+   "origin": [
+    22,
+    24
+   ],
+   "rows": "body_side"
+  },
+  {
+   "name": "head",
+   "z": 2,
+   "origin": [
+    22,
+    17
+   ],
+   "rows": "head_side"
+  },
+  {
+   "name": "hat",
+   "z": 4,
+   "origin": [
+    19,
+    10
+   ],
+   "rows": "hat"
+  },
+  {
+   "name": "leaf",
+   "z": 5,
+   "origin": [
+    25,
+    8
+   ],
+   "rows": [
+    "g...g.",
+    ".gGg.."
+   ]
+  },
+  {
+   "name": "sickle",
+   "z": 6,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "up"
+  },
+  {
+   "name": "arm",
+   "z": 7,
+   "origin": [
+    0,
+    0
+   ],
+   "rows": "arm_up"
+  }
+ ],
+ "frames": [
+  {
+   "name": "right-up",
+   "layers": {
+    "body": {
+     "dy": 0,
+     "rows": "body_side"
+    },
+    "head": {
+     "dy": 0,
+     "rows": "head_side"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "arm": {
+     "rows": "arm_up",
+     "dx": 29,
+     "dy": 19
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 34,
+     "dy": 10
+    }
+   }
+  },
+  {
+   "name": "right-low",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "body_side"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_side"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_side"
+    },
+    "arm": {
+     "rows": "arm_low",
+     "dx": 27,
+     "dy": 25
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 33,
+     "dy": 23
+    }
+   }
+  },
+  {
+   "name": "right-out",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "body_side"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_side"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_fore"
+    },
+    "arm": {
+     "rows": "arm_out",
+     "dx": 27,
+     "dy": 26
+    },
+    "sickle": {
+     "rows": "out",
+     "dx": 34,
+     "dy": 23
+    }
+   }
+  },
+  {
+   "name": "down-right-up",
+   "layers": {
+    "body": {
+     "dy": 0,
+     "rows": "dr"
+    },
+    "head": {
+     "dy": 0,
+     "rows": "head_dr"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "arm": {
+     "rows": "arm_up",
+     "dx": 29,
+     "dy": 19
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 34,
+     "dy": 10
+    }
+   }
+  },
+  {
+   "name": "down-right-low",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "dr"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_dr"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "arm": {
+     "rows": "arm_low",
+     "dx": 27,
+     "dy": 25
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 33,
+     "dy": 23
+    }
+   }
+  },
+  {
+   "name": "down-right-out",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "dr"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_dr"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "arm": {
+     "rows": "arm_out",
+     "dx": 27,
+     "dy": 26
+    },
+    "sickle": {
+     "rows": "out",
+     "dx": 34,
+     "dy": 23
+    }
+   }
+  },
+  {
+   "name": "up-right-up",
+   "layers": {
+    "body": {
+     "dy": 0,
+     "rows": "ur"
+    },
+    "head": {
+     "dy": 0,
+     "rows": "head_ur"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "arm": {
+     "rows": "arm_up",
+     "dx": 29,
+     "dy": 19
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 34,
+     "dy": 10
+    }
+   }
+  },
+  {
+   "name": "up-right-low",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "ur"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_ur"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_d"
+    },
+    "arm": {
+     "rows": "arm_low",
+     "dx": 27,
+     "dy": 25,
+     "hidden": true
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 33,
+     "dy": 23,
+     "hidden": true
+    },
+    "arm_back": {
+     "rows": "arm_low",
+     "dx": 27,
+     "dy": 25,
+     "hidden": false
+    },
+    "sickle_back": {
+     "rows": "low",
+     "dx": 33,
+     "dy": 23,
+     "hidden": false
+    }
+   }
+  },
+  {
+   "name": "up-right-out",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "ur"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_ur"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_da"
+    },
+    "arm": {
+     "rows": "arm_out",
+     "dx": 27,
+     "dy": 26,
+     "hidden": true
+    },
+    "sickle": {
+     "rows": "out",
+     "dx": 34,
+     "dy": 23,
+     "hidden": true
+    },
+    "arm_back": {
+     "rows": "arm_out",
+     "dx": 27,
+     "dy": 26,
+     "hidden": false
+    },
+    "sickle_back": {
+     "rows": "out",
+     "dx": 34,
+     "dy": 23,
+     "hidden": false
+    }
+   }
+  },
+  {
+   "name": "down-up",
+   "layers": {
+    "body": {
+     "dy": 0,
+     "rows": "front"
+    },
+    "head": {
+     "dy": 0,
+     "rows": "head_front"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "raise",
+     "dx": 32,
+     "dy": 15
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 32,
+     "dy": 5
+    }
+   }
+  },
+  {
+   "name": "down-low",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "front"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "cross",
+     "dx": 24,
+     "dy": 26
+    },
+    "sickle": {
+     "rows": "blade_side",
+     "dx": 17,
+     "dy": 24,
+     "mirror": true
+    }
+   }
+  },
+  {
+   "name": "down-out",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "front"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_front"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "down",
+     "dx": 29,
+     "dy": 26
+    },
+    "sickle": {
+     "rows": "low",
+     "dx": 29,
+     "dy": 29
+    }
+   }
+  },
+  {
+   "name": "up-up",
+   "layers": {
+    "body": {
+     "dy": 0,
+     "rows": "back"
+    },
+    "head": {
+     "dy": 0,
+     "rows": "head_back"
+    },
+    "hat": {
+     "dy": 0
+    },
+    "leaf": {
+     "dy": 0
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "raise",
+     "dx": 32,
+     "dy": 15
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 32,
+     "dy": 5
+    }
+   }
+  },
+  {
+   "name": "up-low",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "back"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_back"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "cross",
+     "dx": 24,
+     "dy": 26,
+     "hidden": true
+    },
+    "sickle": {
+     "rows": "blade_side",
+     "dx": 17,
+     "dy": 24,
+     "mirror": true,
+     "hidden": true
+    },
+    "arm_back": {
+     "rows": "cross",
+     "dx": 24,
+     "dy": 26,
+     "hidden": false
+    },
+    "sickle_back": {
+     "rows": "blade_side",
+     "dx": 17,
+     "dy": 24,
+     "mirror": true,
+     "hidden": false
+    }
+   }
+  },
+  {
+   "name": "up-out",
+   "layers": {
+    "body": {
+     "dy": 1,
+     "rows": "back"
+    },
+    "head": {
+     "dy": 1,
+     "rows": "head_back"
+    },
+    "hat": {
+     "dy": 1
+    },
+    "leaf": {
+     "dy": 1
+    },
+    "legs": {
+     "rows": "legs_front"
+    },
+    "arm": {
+     "rows": "down",
+     "dx": 29,
+     "dy": 7,
+     "hidden": true
+    },
+    "sickle": {
+     "rows": "up",
+     "dx": 27,
+     "dy": 1,
+     "hidden": true
+    },
+    "arm_back": {
+     "rows": "down",
+     "dx": 29,
+     "dy": 7,
+     "hidden": false
+    },
+    "sickle_back": {
+     "rows": "up",
+     "dx": 27,
+     "dy": 1,
+     "hidden": false
+    }
+   }
+  }
+ ]
+}

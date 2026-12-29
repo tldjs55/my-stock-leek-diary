@@ -1,0 +1,12 @@
+{
+  "schema": "codeart2d.fx.v1", "canvas": [48, 40], "origin": [24, 32],
+  "palette": {"light": "#a97c5c", "mid": "#80543a", "dark": "#5a3823", "leaf": "#a6e283"},
+  "effects": [
+    {"id": "pull", "durationMs": 450, "impactMs": 0, "seed": 5,
+     "ramps": {"dirt": ["light", "mid", "dark"]},
+     "primitives": [
+       {"type": "dust", "ramp": "dirt", "origin": [24, 31], "count": 6, "spread": 16, "rise": 6, "drift": 6, "radius": [1.2, 2.6], "lifeMs": 380},
+       {"type": "sparks", "ramp": "dirt", "origin": [24, 30], "count": 11, "angle": -90, "spread": 130, "speed": 70, "lifeMs": 380, "length": 2, "gravity": 210}
+     ]}
+  ]
+}

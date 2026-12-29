@@ -1,0 +1,11 @@
+{
+  "schema": "codeart2d.material_spec.v1",
+  "tile_size": 16, "variants": 8, "seed": 23,
+  "materials": {
+    "grass": {"ramp": ["#5f9a3a", "#74ae42", "#8bc34f", "#a3d463", "#c0e67f"],
+      "texture": {"base": 2, "marks": [{"rows": ["1.1", ".1."], "weight": 4}, {"rows": ["3", "1"], "weight": 4}, {"rows": ["3.3", "131"], "weight": 2}, {"rows": ["33"], "weight": 2}, {"rows": ["4", "3", "1"], "weight": 1}, {"rows": ["11"], "weight": 2}], "marks_per_tile": [4, 7]}},
+    "soil": {"ramp": ["#5a3823", "#6d452c", "#80543a", "#94664a", "#a97c5c"],
+      "texture": {"base": 2, "marks": [{"rows": ["333", "111"], "weight": 4}, {"rows": ["1111"], "weight": 3}, {"rows": ["33"], "weight": 3}, {"rows": ["43", "10"], "weight": 2}, {"rows": ["1"], "weight": 2}, {"rows": ["0"], "weight": 1}], "marks_per_tile": [4, 6]}}
+  },
+  "sets": [{"kind": "flat", "materials": ["grass"]}, {"kind": "flat", "materials": ["soil"]}]
+}
